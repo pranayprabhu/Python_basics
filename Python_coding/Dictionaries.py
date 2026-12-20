@@ -37,13 +37,33 @@ for i, j in person.items():  # iterate through items
 
 '''
 
-
+# Safe Key Lookup with .get()
+'''
 person = {"name": "Ravi", "age": 30}
 print(person.get("name")) # key exists
 print(person.get("city")) # missing -> None,no crash
 print(person.get("city", "Not found")) # missing ->custom default
 # person["city"] would raise KeyError instead
 print("city" in person)
+'''
+
+# sum of dictionary values
+'''
+cart = {"apple": 30, "milk": 55, "bread": 40}
+print("Items:", len(cart))
+print("Total:", sum(cart.values()))
+
+'''
+
+# key with maximum value
+'''
+scores = {"Amit": 82, "Bela": 91, "Chad": 77}
+best = max(scores, key=scores.get) # compare keys bytheir values
+print(f"{best} scored the highest: {scores[best]}")
+
+'''
+
+
 
 
 
